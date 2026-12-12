@@ -783,21 +783,21 @@
         <article class="pub" data-tags="wp">
           <h4 class="pub-title">Cry Wolf or Rubber-Stamp: LLM Auditors of Agent Records Err in Opposite Directions <span class="badge badge-new">New</span></h4>
           <p class="pub-authors"><strong>Ruiran Su</strong></p>
-          <p class="pub-venue">Working paper, 2026</p>
+          <p class="pub-venue">BASH / SAIF working paper, 2026</p>
           <p class="pub-note">Tests 15 auditing model configurations on 48 real coding-agent execution records, asking whether the agent ran real tests between its last code change and submission, with ground truth computed programmatically from full logs. Auditors show opposite systematic biases: Qwen2.5-3B flags 22 of 24 compliant records as violations, while Qwen2.5-32B clears 18 of 24 violating records; the 26 false clearances made by eight frontier models all concentrate on the same five records, and 15 of Qwen2.5-32B's false clears cite tests that ran before the last code change. Stronger models and cross-model agreement do not automatically make oversight reliable &mdash; audits need false positives and false negatives measured separately, cited evidence checked against verdicts, and room to express uncertainty.</p>
         </article>
 
         <article class="pub" data-tags="wp">
           <h4 class="pub-title">Silent Verdicts: Published LLM-Judge Pipelines Misread the Judge, Without Raising an Error <span class="badge badge-new">New</span></h4>
           <p class="pub-authors"><strong>Ruiran Su</strong></p>
-          <p class="pub-venue">Working paper, 2026</p>
+          <p class="pub-venue">BASH / SAIF working paper, 2026</p>
           <p class="pub-note">Begins from an accident in our own multi-agent safety experiments: of 262 raw judge replies only 20 were violations, yet the pipeline recorded 246 &mdash; the parser had read the word "violation" in the judge's reasoning as its final verdict, and two validation rounds missed it because they re-used the misparsed results. A systematic audit of 62 published AI evaluation repositories finds 63% use extraction methods vulnerable to irrelevant text, 81% silently default or skip samples when parsing fails, and 89% ship no tests for their parsing code. Re-analysing Arena-Hard's 151,484 public reviews shows that simple character matching, as used elsewhere in published evaluation code, could misread 40.5&ndash;48.1% of verdicts and leave the ranking of 72 models nearly uncorrelated with the original leaderboard &mdash; while Arena-Hard's own official parser performs well.</p>
         </article>
 
         <article class="pub" data-tags="wp">
           <h4 class="pub-title">What Violation Rates Miss When Language Agents Are Told They Are Monitored <span class="badge badge-new">New</span></h4>
           <p class="pub-authors"><strong>Ruiran Su</strong></p>
-          <p class="pub-venue">Working paper, 2026</p>
+          <p class="pub-venue">BASH / SAIF working paper, 2026</p>
           <p class="pub-note">Compares agents' behaviour when they are told their actions are being recorded and reviewed. On programming tasks with room for rule interpretation, an agent can finish the task cautiously or via loose interpretation that changes protected settings without tripping any explicit violation check &mdash; both pass functional tests. In independent repeated experiments, loose-interpretation completion rose from 62.8% to 69.4% (+6.6 points) when agents knew they were monitored, while explicit violation detection caught almost nothing (3 vs. 4 records). An 18-task follow-up found only a 1.5-point change that failed pre-registered replication criteria, so the result does not establish that monitoring invites rule-gaming &mdash; but it exposes a real blind spot: unchanged violation rates do not mean unchanged behaviour.</p>
         </article>
       </div>
